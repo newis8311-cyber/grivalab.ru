@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://newis8311-cyber.github.io/grivalab.ru/sitemap.xml
